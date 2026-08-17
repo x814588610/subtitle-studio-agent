@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local application data and secrets
+.env
+.env.*
+!.env.example
+.subtitle-studio-data/
+config.json
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+terms/
+
+# Build output
+build/
+dist/
+*.spec
+_internal/
+*.exe
+*.zip
+
+# Local models and OCR resources
+.EasyOCR/
+*.pth
+*.pt
+*.onnx
+tessdata/
+
+# Generated test artifacts
+tests/scratch/
+tests/ocr-debug/
+tests/fullscreen-chain/
+tests/ui-config/
+tests/*.png
+tests/*.jpg
+tests/fixtures/*.png
+
+# User media and subtitle output
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.ass
+*.vtt
+!tests/fixtures/sample.mkv
+!tests/fixtures/sample.srt
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
